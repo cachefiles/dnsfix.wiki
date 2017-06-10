@@ -7,6 +7,5 @@
 if no error, the generate the dnsfix 
 * then you can run it now
 
-    > # ./dnsfix -f dnstxrelay.conf -c p.yiz.me 
-
+    > # ./dnsfix -f dnstxrelay.conf -c p.yrli.bid
 * the config file dnstxrelay.conf, you need to edit it first to fit your use.
